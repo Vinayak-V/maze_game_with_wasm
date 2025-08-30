@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Runner - WASM Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>Maze Runner</h1>
+            <div class="game-info">
+                <span id="moves">Moves: 0</span>
+                <span id="timer">Time: 00:00</span>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="controls">
+                <button id="newGameBtn">New Game</button>
+                <button id="solveBtn">Show Solution</button>
+                <div class="difficulty">
+                    <label for="difficulty">Difficulty:</label>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>How to Play:</h3>
+            <p>Use <strong>WASD</strong> or <strong>Arrow Keys</strong> to move the player (green square)</p>
+            <p>Find the exit (red square) without hitting the walls (black)</p>
+            <p>Complete the maze in the fewest moves and fastest time!</p>
+        </div>
+    </div>
+    
+    <script src="maze.js"></script>
+</body>
+</html>

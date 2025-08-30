@@ -1,0 +1,40 @@
+{
+  "name": "maze-runner-wasm",
+  "version": "1.0.0",
+  "description": "A web-based maze game with JavaScript frontend and C++ WASM backend",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "bash build.sh",
+    "build:win": "build.bat",
+    "clean": "rm -rf build/ *.js *.wasm",
+    "clean:win": "if exist build rmdir /s build && del *.js *.wasm"
+  },
+  "keywords": [
+    "maze",
+    "game",
+    "webassembly",
+    "wasm",
+    "cpp",
+    "javascript",
+    "html5",
+    "canvas",
+    "emscripten"
+  ],
+  "author": "Maze Runner Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/maze-runner-wasm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/maze-runner-wasm/issues"
+  },
+  "homepage": "https://github.com/yourusername/maze-runner-wasm#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
